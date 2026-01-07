@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stacy Monica | Front-End Developer</title>
+  <meta name="description" content="Stacy Monica – Front-End Developer creating clean, responsive, and user-friendly websites." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --gray: #64748b;
+      --radius: 14px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      color: var(--dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero h2 {
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: var(--gray);
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      margin-bottom: 2rem;
+      color: #334155;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .btn {
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 500;
+      border: 2px solid var(--primary);
+      transition: all 0.3s ease;
+    }
+
+    .btn.primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn.primary:hover {
+      background: #1e40af;
+    }
+
+    .btn.outline {
+      color: var(--primary);
+      background: transparent;
+    }
+
+    .btn.outline:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      color: var(--gray);
+      margin-bottom: 3rem;
+    }
+
+    /* ABOUT */
+    .about p {
+      max-width: 700px;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      font-weight: 500;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .project {
+      background: #fff;
+      padding: 2rem;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .project h3 {
+      font-size: 1.2rem;
+    }
+
+    .project p {
+      color: var(--gray);
+      flex-grow: 1;
+    }
+
+    .project a {
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      background: var(--primary);
+      color: #fff;
+      padding: 3rem;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin: 1rem 0 2rem;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: #fff;
+      color: var(--primary);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 500;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--gray);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Stacy</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Hi, I’m Stacy 👋</h1>
+      <h2>Front-End Developer</h2>
+      <p>
+        I design and build clean, responsive, and user-friendly websites that help
+        individuals and businesses create a strong online presence.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="#contact" class="btn outline">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-desc">Who I am and what I do</p>
+    <p>
+      I’m a passionate front-end developer focused on building modern, responsive,
+      and visually appealing websites. I enjoy transforming ideas into digital
+      experiences that are both functional and engaging.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-desc">Technologies I work with</p>
+    <div class="skills-grid">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">UI/UX Basics</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-desc">Some of my recent work</p>
+    <div class="projects-grid">
+      <div class="project">
+        <div class="project">
+  <h3>Crystal_ipos</h3>
+  <p>
+    A Point of Sale (POS) system is a digital solution that helps businesses manage sales transactions efficiently. 
+    It allows merchants to process payments, track inventory,
+     generate sales reports, and manage customer data in real time. 
+     By automating daily operations, a POS system improves accuracy,<br> saves time, 
+     and enhances the overall customer experience.
+  </p>
+  <a href="https://github.com/Tess-9520/crystal_ipos" target="_blank">
+    Live Demo
+  </a>
+  <a href="https://github.com/Tess-9520/crystal_ipos" target="_blank">
+    GitHub Repo
+  </a>
+</div>
+
+      <div class="project">
+  <h3>Sidebar Menu</h3>
+  <p>
+    The Sidebar Menu is a responsive and interactive navigation component that enhances user experience on websites and applications. It provides easy access to different sections or pages, adapts to various screen sizes, and can include features like collapsible submenus and icons. By improving site navigation, 
+    it helps users find information quickly and efficiently while maintaining<br>
+     a clean and modern interface.
+  </p>
+  <a href="https://github.com/Tess-9520/sidebar_menu" target="_blank">
+    Live Demo
+  </a>
+  <a href="https://github.com/Tess-9520/sidebar_menu" target="_blank">
+    GitHub Repo
+  </a>
+</div>
+     <div class="project">
+        <h3>Text-To-Speech Converter</h3>
+    <p>
+    The Speech-to-Text Converter is an application that transforms spoken words into written text in real time.
+     It leverages modern speech recognition technology to provide accurate <br>
+     and fast transcription, making it useful for meetings, lectures, and content creation. <br>
+     This tool improves productivity by allowing users to capture ideas verbally and 
+     instantly convert them into editable text..
+    </p>
+  <a href="https://github.com/Tess-9520/Text-To-Speech-Converter" target="_blank">
+    Live Demo
+  </a>
+  <a href="https://github.com/Tess-9520/Text-To-Speech-Converter" target="_blank">
+    GitHub Repo
+  </a>
+</div>
+    <div class="project">
+     <h3>Popup Project</h3>
+  <p>
+    The Popup component is an interactive element that displays important information, notifications, 
+    or forms without navigating away from the current page. <br>It is fully responsive, easy to trigger, and designed to enhance user experience by delivering messages or actions in a clear and unobtrusive way. 
+    This feature improves engagement while maintaining a clean and modern interface.
+  </p>
+  <a href="https://github.com/Tess-9520/Popup_project" target="_blank">
+    Live Demo
+  </a>
+  <a href="https://github.com/Tess-9520/Popup_project" target="_blank">
+    GitHub Repo
+  </a>
+</div>
+ </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-box">
+      <h2>Let’s Work Together</h2>
+      <p>Have a project in mind or need a website?</p>
+      <a href="mailto:stacymonica543@email.com">Email Me</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Stacy Monica. All rights reserved.
+  </footer>
+
+</body>
+</html>
